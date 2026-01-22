@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home | Your Name</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page-home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header container">
+    <div class="header-top">
+      <div class="header-text">
+        <h1 class="page-title">Your Name</h1>
+        <p class="subtitle">Aspiring Web Developer • BTech (CSE) • Building clean and accessible websites.</p>
+      </div>
+
+      <img class="profile-img" src="assets/profile.jpg" alt="Profile photo of Your Name" width="160" height="160" />
+    </div>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <!-- Relative paths: all pages are in same folder -->
+        <li><a class="nav-link" href="home.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <div class="cards">
+      <section class="card">
+        <h2 class="section-title">Welcome</h2>
+        <p>
+          This is my multi-page website built using semantic HTML and reusable CSS. Use the navigation above
+          to move between pages.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">What I’m Learning</h2>
+        <div class="skill-tags" aria-label="Skills list">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">Flexbox</span>
+          <span class="tag">Git</span>
+        </div>
+        <ul class="list">
+          <li>Semantic HTML structure</li>
+          <li>Box model + layout basics</li>
+          <li>Flexbox responsive design</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Quick Links</h2>
+        <p><a class="nav-link" href="about.html">Go to About →</a></p>
+        <p><a class="nav-link" href="contact.html">Go to Contact →</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© 2026 Shubham. Multi-page website using reusable CSS.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,308 @@
+/* ===== Task 2 + Task 3 + Task 4: Full style.css ===== */
+
+/* Global reset + predictable box model */
+* {
+  box-sizing: border-box;
+}
+
+/* Global page styling */
+body {
+  margin: 0;                 /* removes default browser margin */
+  font-family: Arial, sans-serif;
+  background: #f6f7fb;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+/* Centered layout container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;            /* centers the container */
+  padding: 16px;             /* space inside the container */
+}
+
+/* ===== Accessibility: Skip link ===== */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: #fff;
+  padding: 10px 12px;
+  border: 2px solid #000;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+}
+
+/* ===== Header (Task 2 + Flexbox Task 3) ===== */
+.site-header {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin-top: 16px;
+  padding: 16px;
+}
+
+/* Flexbox: align header text + image, wrap on small screens */
+.header-top {
+  display: flex;                 /* enables flex layout */
+  justify-content: space-between;/* space between text and image */
+  align-items: center;           /* vertical alignment */
+  gap: 16px;                     /* spacing between flex items */
+  flex-wrap: wrap;               /* wrap on smaller screens */
+}
+
+.header-text {
+  flex: 1;                       /* take remaining available space */
+  min-width: 220px;              /* prevent text from becoming too narrow */
+}
+
+.page-title {
+  margin: 0 0 6px 0;
+}
+
+.subtitle {
+  margin: 0;
+}
+
+/* Profile image box model */
+.profile-img {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 6px;
+  background: #fafafa;
+}
+
+/* ===== Navigation (Task 2 + Flexbox Task 3) ===== */
+.site-nav {
+  margin-top: 10px;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0 0;
+
+  display: flex;              /* flex row for nav items */
+  gap: 10px;                  /* spacing between links */
+  flex-wrap: wrap;            /* wrap to next line on small screens */
+  align-items: center;        /* vertical alignment */
+  justify-content: flex-start;/* align to left */
+}
+
+.nav-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #1a1a1a;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  padding: 8px 10px;          /* box model: inside spacing */
+  border-radius: 10px;
+}
+
+.nav-link:hover {
+  background: #f0f3ff;
+}
+
+.nav-link:focus {
+  outline: 3px solid #111;
+  outline-offset: 2px;
+}
+
+/* ===== Cards layout (Flexbox Task 3) ===== */
+.cards {
+  display: flex;              /* sections behave like flex items */
+  flex-wrap: wrap;            /* wrap cards to next row */
+  gap: 16px;                  /* spacing between cards */
+  align-items: stretch;       /* equal height cards in same row */
+  margin-top: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 0;
+
+  flex: 1 1 280px;            /* responsive card width */
+  /* flex: grow shrink basis */
+}
+
+.section-title {
+  margin-top: 0;
+}
+
+/* Inner card for articles */
+.inner-card {
+  border: 1px dashed #cbd5e1; /* to show nested box model */
+  background: #fbfdff;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 10px;
+}
+
+.subheading {
+  margin-top: 0;
+}
+
+/* Lists */
+.list {
+  margin: 8px 0 0 18px;
+  padding: 0;
+}
+
+.list li {
+  margin: 6px 0;
+}
+
+/* Skill tags (Flexbox Task 3) */
+.skill-tags {
+  display: flex;              /* tags in a row */
+  flex-wrap: wrap;            /* wrap tags */
+  gap: 8px;                   /* spacing between tags */
+  align-items: center;        /* vertical alignment */
+  margin: 8px 0 12px 0;
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: #ffffff;
+}
+
+/* Back to top link */
+.back-top {
+  text-decoration: none;
+  border-bottom: 1px solid #999;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin: 16px auto 18px auto;
+  padding: 16px;
+}
+
+/* ===== Task 4: Active nav link highlight (multi-page) ===== */
+/* Add class on <body>: page-home / page-about / page-contact */
+.page-home .nav-link[href="home.html"],
+.page-about .nav-link[href="about.html"],
+.page-contact .nav-link[href="contact.html"] {
+  border-color: #111;
+  outline: 3px solid #111;
+  outline-offset: 2px;
+}
+
+/* ===== Small-screen improvements ===== */
+@media (max-width: 480px) {
+  .nav-link {
+    padding: 10px 12px;
+  }
+}
+
+/* ===== Task 5: Contact Form Styling (HTML validation only) ===== */
+
+.contact-form {
+  margin-top: 12px;
+}
+
+/* Group form elements logically */
+.form-group {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 12px 0;
+  background: #ffffff;
+}
+
+.form-legend {
+  padding: 0 6px;
+  font-weight: 700;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+label {
+  font-weight: 700;
+}
+
+/* Inputs + textarea */
+input,
+textarea {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Focus state for accessibility */
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 3px solid #111;
+  outline-offset: 2px;
+}
+
+/* Hint text */
+.hint {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+/* Validation feedback (browser decides messages; we just give visual cues) */
+input:required:invalid,
+textarea:required:invalid {
+  border-color: #b91c1c;
+}
+
+input:required:valid,
+textarea:required:valid {
+  border-color: #15803d;
+}
+
+/* Buttons */
+.form-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.btn {
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.btn:hover {
+  background: #f0f3ff;
+}
+
+.btn-secondary {
+  background: #fafafa;
+}
+
+.note {
+  margin-top: 10px;
+  font-size: 0.95rem;
+}

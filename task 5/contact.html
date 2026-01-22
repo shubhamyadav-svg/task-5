@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact |Shubham Yadav</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page-contact">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header container">
+    <div class="header-top">
+      <div class="header-text">
+        <h1 class="page-title">Contact</h1>
+        <p class="subtitle">Send a message using the form below (HTML validation only).</p>
+      </div>
+
+      <img class="profile-img" src="assets/profile.jpg" alt="Profile photo of Your Name" width="160" height="160" />
+    </div>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="home.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <div class="cards">
+      <section class="card">
+        <h2 class="section-title">Contact Form</h2>
+
+        <!--
+          Task 5 requirement: HTML validation only (no JS).
+          Using POST as best practice for forms that send data.
+          action is # because we’re not connecting backend yet.
+        -->
+        <form class="contact-form" action="#" method="post">
+          <!-- Grouping fields logically -->
+          <fieldset class="form-group">
+            <legend class="form-legend">Your Details</legend>
+
+            <div class="field">
+              <label for="fullName">Full Name *</label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                required
+                minlength="3"
+                maxlength="40"
+                placeholder="e.g., Shubham Yadav"
+                autocomplete="name"
+              />
+              <small class="hint">3–40 characters.</small>
+            </div>
+
+            <div class="field">
+              <label for="email">Email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                maxlength="60"
+                placeholder="e.g., you@example.com"
+                autocomplete="email"
+              />
+              <small class="hint">Must be a valid email format.</small>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone *</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                required
+                inputmode="numeric"
+                pattern="^[6-9]\d{9}$"
+                placeholder="10-digit mobile (India)"
+                autocomplete="tel"
+              />
+              <small class="hint">Pattern: 10 digits starting with 6–9.</small>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-group">
+            <legend class="form-legend">Message</legend>
+
+            <div class="field">
+              <label for="subject">Subject *</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                required
+                minlength="5"
+                maxlength="60"
+                placeholder="e.g., Internship / Collaboration"
+              />
+              <small class="hint">5–60 characters.</small>
+            </div>
+
+            <div class="field">
+              <label for="message">Your Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                required
+                minlength="10"
+                maxlength="300"
+                rows="6"
+                placeholder="Write your message here..."
+              ></textarea>
+              <small class="hint">10–300 characters.</small>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Send Message</button>
+            <button class="btn btn-secondary" type="reset">Reset</button>
+          </div>
+
+          <p class="note">
+            Note: This form uses <strong>browser HTML validation</strong> only (no JavaScript).
+          </p>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Other Ways</h2>
+        <p><strong>Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">github.com/yourusername</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">linkedin.com/in/yourusername</a></p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Back</h2>
+        <p><a class="nav-link" href="home.html">← Go to Home</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© 2026 Shubham. Multi-page website with HTML validated contact form.</p>
+  </footer>
+</body>
+</html>
